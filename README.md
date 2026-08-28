@@ -5,9 +5,9 @@ Chat with your PDFs. Upload a PDF, and DocHelper chunks, embeds, and indexes it,
 Features:
 
 - Drag-and-drop PDF upload with per-file status (uploading, indexing, ready, failed)
-- Document library with status badges and polling while a document is being indexed
+- Document library with status badges and polling while a document is being indexed.
 - Per-document chat with streaming answers and expandable sources (page numbers + excerpts)
-- Stateless chat — every question is answered independently against the document's chunks
+- Stateless chat — every question is answered independently against the document's chunks.
 
 ## Architecture
 
